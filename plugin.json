@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ai-media-studio",
+  "displayName": "AI Media Studio",
+  "version": "1.0.0",
+  "description": "Connects JsonCut, fal.ai, and ElevenLabs remote MCP servers to generate audio, images, and video and assemble editable projects.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Verify the JsonCut connection and read its authoring guide",
+    "Find a fal.ai model for image-to-video generation without running it",
+    "Generate a 15-second voiceover in ElevenLabs and assemble a short video in JsonCut"
+  ],
+  "author": "AI Media Studio",
+  "repository": "https://github.com/dilipkumar1927/ai-media-studio",
+  "license": "MIT",
+  "keywords": [
+    "jsoncut",
+    "fal",
+    "elevenlabs",
+    "video",
+    "audio",
+    "image-generation",
+    "voiceover",
+    "media"
+  ]
+}

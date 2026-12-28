@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "jsoncut": {
+      "serverUrl": "https://mcp.jsoncut.com/mcp",
+      "timeoutSeconds": 600
+    },
+    "fal": {
+      "serverUrl": "https://mcp.fal.ai/mcp-relay",
+      "timeoutSeconds": 600
+    },
+    "elevenlabs": {
+      "serverUrl": "https://api.elevenlabs.io/v1/mcp",
+      "timeoutSeconds": 600
+    }
+  }
+}
